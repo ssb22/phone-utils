@@ -147,6 +147,7 @@ So yes, “consult your doctor” stays. (But this is not medical advice. Consul
 
 Copyright and Trademarks:
 All material © Silas S. Brown unless otherwise stated.
+Alexa is a trademark of Amazon.com, Inc. or its affiliates.
 Amazon Prime is a trademark of Amazon Technologies, Inc.
 Android is a trademark of Google LLC.
 App Store is a registered trademark owned by Apple Inc.
