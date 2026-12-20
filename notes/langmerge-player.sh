@@ -16,6 +16,8 @@
 : ${VideoLang:=Chinese}
 : ${BluetoothMac:=45:67:89:ab:cd:ef}
 
+which -s socat || sudo apt install socat
+
 cleanup() {
     kill -9 $L1AUDIO $L2VIDEO 2>/dev/null
     pkill -P $$ mpv 2>/dev/null
